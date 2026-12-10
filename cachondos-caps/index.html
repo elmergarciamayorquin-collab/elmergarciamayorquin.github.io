@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cachondos-Caps | Gorras 59FIFTY</title>
+  <meta name="description" content="Gorras New Era 59FIFTY. Elige la tuya y pídela por WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="#inicio" class="logo">cachondos<span>-Caps</span></a>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#catalogo">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-text">
+        <h1>
+          <span class="line">cachondos</span>
+          <span class="line outline">caps</span>
+        </h1>
+        <p>Gorras 59FIFTY de las que se notan. Escoge tu modelo, elige tu talla y pídela directo por WhatsApp.</p>
+        <a href="#catalogo" class="btn">Ver gorras</a>
+      </div>
+      <div class="hero-img">
+        <img src="img/cupido-rojo.jpg" alt="Gorra roja con cupidos bordados">
+      </div>
+    </section>
+
+    <section class="catalogo" id="catalogo">
+      <div class="catalogo-head">
+        <h2>Productos</h2>
+        <div class="filtros" role="group" aria-label="Filtrar por color">
+          <button class="chip activo" data-filtro="todas">Todas</button>
+          <button class="chip" data-filtro="roja">Rojas</button>
+          <button class="chip" data-filtro="negra">Negras</button>
+          <button class="chip" data-filtro="azul">Azul marino</button>
+        </div>
+      </div>
+
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="pasos" id="como-pedir">
+      <h2>Cómo pedir</h2>
+      <ol>
+        <li><strong>Elige</strong> la gorra que te guste.</li>
+        <li><strong>Selecciona</strong> tu talla.</li>
+        <li><strong>Pulsa “Pedir por WhatsApp”</strong> y te abrimos el chat con el mensaje ya escrito.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer id="contacto">
+    <div>
+      <p class="logo big">cachondos<span>-Caps</span></p>
+      <p>Pedidos y preguntas por WhatsApp o Instagram</p>
+    </div>
+    <div class="contacto-botones">
+      <a class="btn" id="contacto-link" href="#" target="_blank" rel="noopener">WhatsApp +52 695 110 2022</a>
+      <a class="btn btn-ig" href="https://www.instagram.com/sky6cry_/" target="_blank" rel="noopener">Instagram @sky6cry_</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
